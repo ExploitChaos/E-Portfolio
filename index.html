@@ -14,6 +14,15 @@
         .project-card:hover {
             transform: translateY(-4px);
         }
+        .interactive-card { 
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); 
+            border: 1px solid transparent; 
+        }
+        .interactive-card:hover { 
+            border-color: #3b82f6; 
+            box-shadow: 0 20px 40px -15px rgba(59, 130, 246, 0.3); 
+            transform: translateY(-6px) scale(1.01); 
+        }
     </style>
 </head>
 <body class="bg-white text-slate-900">
@@ -64,18 +73,36 @@
                     As an <strong>Eagle Scout</strong>, I’ve always been committed to community service. For my Eagle project, I led the landscaping and installation of seating at our county’s Veterans Wall—a project that taught me the importance of precision, project management, and delivering results that last.
                 </p>
                 <div class="pt-4 flex items-center space-x-4">
-                    <span class="bg-blue-600 text-white px-4 py-2 rounded font-bold text-xs uppercase">Looking for: Summer Internship / Full-Time Graduate Roles</span>
+                    <span class="bg-blue-600 text-white px-4 py-2 rounded font-bold text-xs uppercase">Looking for: Full-Time Graduate Roles</span>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Professional Experience Section -->
+    <section id="experience" class="py-24 px-6 bg-white border-b border-slate-100">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-xs font-bold text-blue-600 uppercase tracking-[0.2em] mb-12">Professional Experience</h2>
+            <div class="border-l-2 border-slate-200 pl-8 relative group">
+                <div class="absolute w-4 h-4 bg-blue-600 rounded-full -left-[9px] top-1 group-hover:scale-125 transition-transform"></div>
+                <h3 class="text-2xl font-bold text-slate-900">IT Specialist Intern</h3>
+                <p class="text-blue-700 font-semibold mb-4 uppercase tracking-wide text-sm">ATS Innovation</p>
+                <p class="text-slate-600 text-sm leading-relaxed max-w-2xl">
+                    Managing IT infrastructure, troubleshooting hardware and software systems, and leveraging full-stack development principles to optimize technical workflows and support enterprise operations.
+                </p>
+            </div>
+        </div>
+    </section>
+
     <main id="projects" class="py-24 px-6 max-w-5xl mx-auto">
-        <h2 class="text-xs font-bold text-blue-600 uppercase tracking-[0.2em] mb-12">Professional Portfolio</h2>
-        
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+        <div class="mb-12">
+            <h2 class="text-xs font-bold text-blue-600 uppercase tracking-[0.2em]">Professional Portfolio</h2>
+        </div>
+
+        <!-- Project Grid -->
+        <div id="project-grid" class="grid grid-cols-1 md:grid-cols-2 gap-10">
             
-            <div class="project-card group bg-white p-10 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 transition-all duration-300 flex flex-col justify-between">
+            <div class="project-card interactive-card group bg-white p-10 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 flex flex-col justify-between">
                 <div>
                     <div class="flex justify-between items-start mb-6">
                         <h3 class="text-2xl font-bold text-slate-900">Hyprlite</h3>
@@ -88,20 +115,20 @@
                 </a>
             </div>
 
-            <div class="project-card group bg-white p-10 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 transition-all duration-300 flex flex-col justify-between">
+            <div class="project-card interactive-card group bg-white p-10 rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/50 flex flex-col justify-between">
                 <div>
                     <div class="flex justify-between items-start mb-6">
-                        <h3 class="text-2xl font-bold text-slate-900">Elixir Mixer</h3>
+                        <h3 class="text-2xl font-bold text-slate-900">CastIronNews</h3>
                         <span class="bg-emerald-50 text-emerald-700 text-[10px] font-bold px-3 py-1 rounded-full uppercase border border-emerald-100">Full-Stack SaaS</span>
                     </div>
                     <p class="text-slate-600 mb-8 leading-relaxed text-sm">A comprehensive publication engine featuring automated newsletter generation, secure subscription services, and a custom front-to-back news delivery system.</p>
                 </div>
-                <a href="https://elixirmixeronwheels.com" target="_blank" class="text-blue-700 font-bold flex items-center group-hover:underline text-sm uppercase tracking-wider">
+                <a href="https://castironnews.com" target="_blank" class="text-blue-700 font-bold flex items-center group-hover:underline text-sm uppercase tracking-wider">
                     Analyze Project <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
 
-            <div class="project-card group bg-slate-900 p-10 rounded-3xl shadow-2xl transition-all duration-300 md:col-span-2 flex flex-col md:flex-row justify-between items-center text-white">
+            <div class="project-card interactive-card group bg-slate-900 p-10 rounded-3xl shadow-2xl md:col-span-2 flex flex-col md:flex-row justify-between items-center text-white">
                 <div class="md:max-w-xl text-center md:text-left">
                     <div class="flex items-center justify-center md:justify-start space-x-4 mb-6">
                         <h3 class="text-2xl font-bold">Surface Theory Co.</h3>
